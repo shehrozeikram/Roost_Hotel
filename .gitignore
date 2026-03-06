@@ -1,0 +1,34 @@
+# Config with secrets (use config.example.php as template)
+config/config.php
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+db_dump.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+*.code-workspace
+
+# Cursor
+.cursor/
+
+# Logs and temp
+*.log
+logs/
+tmp/
+temp/
+
+# Composer (if you add it later)
+/vendor/
+
+# Environment
+.env
+.env.local
+.env.*.local

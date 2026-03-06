@@ -1,0 +1,60 @@
+Array
+(
+    [action] => process_order
+    [location_id] => 2
+    [checkout_mode] => save_table
+    [existing_order_id] => 0
+    [recipe_id] => Array
+        (
+            [0] => 29
+            [1] => 5
+        )
+
+    [qty] => Array
+        (
+            [0] => 1
+            [1] => 1
+        )
+
+    [price] => Array
+        (
+            [0] => 100
+            [1] => 1750
+        )
+
+    [line_discount] => Array
+        (
+            [0] => 0
+            [1] => 0
+        )
+
+    [line_note] => Array
+        (
+            [0] => 
+            [1] => 
+        )
+
+    [service_mode] => dine-in
+    [table_id] => 2
+    [tax_rate] => 16
+    [service_charge_rate] => 0
+    [customer_phone] => 
+    [selected_customer_id] => 
+    [customer_name] => 
+    [customer_email] => 
+    [guest_count] => 1
+    [discount] => 0
+    [manager_pin] => 
+    [waiter_id] => 
+    [tip] => 0
+    [payment_method1] => cash
+    [payment_amount1] => 2146.00
+    [payment_method2] => 
+    [payment_amount2] => 
+    [payment_method3] => 
+    [payment_amount3] => 
+    [booking_id] => 
+    [room_ref] => 
+    [event_id] => 
+    [print_kot] => 1
+)
